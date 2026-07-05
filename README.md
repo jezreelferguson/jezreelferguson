@@ -79,7 +79,15 @@ I'm a Full Stack Software Engineer with experience building AI/ML solutions, bac
 
   I'm currently open to remote opportunities.
 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=jezreelferguson&theme=nightowl&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=jezreelferguson&theme=nightowl&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=jezreelferguson&theme=nightowl&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
+---
+[![](https://komarev.com/ghpvc/?username=jezreelferguson&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ## 📈 Contribution Graph
 
