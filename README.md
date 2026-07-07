@@ -85,12 +85,12 @@ I'm a Full Stack Software Engineer with experience building AI/ML solutions, bac
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=jezreelferguson&theme=nightowl&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=jezreelferguson&icon=0&color=0)](https://visitcount.itsvg.in)
+<!--[![](https://komarev.com/ghpvc/?username=jezreelferguson&icon=0&color=0)](https://visitcount.itsvg.in) -->
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ## 📈 Contribution Graph
 
-<!--[![Anokye's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=jezreelferguson&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
+[![Anokye's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=jezreelferguson&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph) 
 
 ![](https://komarev.com/ghpvc/?username=jezreelferguson&color=0e75b6&style=flat)
