@@ -8,13 +8,11 @@ I'm a Full Stack Software Engineer with experience building AI/ML solutions, bac
 </p>
 
 
-### 🌐 Connect With Me
-
-| **Socials** | **My Work** |
-| :--- | :--- |
-| [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/anokye-ferguson-adu-2b0069306/) | [![Portfolio](https://shields.io)](https://ferguson-dev.vercel.app) |
-| [![Email](https://shields.io)](mailto:blueinv73@gmail.com) | |
-| [![TikTok](https://shields.io)](https://www.tiktok.com/@iliminode) | |
+### 📩 Reach Out
+*   💼 **Professional:** Connect on [LinkedIn](https://www.linkedin.com/in/anokye-ferguson-adu-2b0069306/)
+*   🚀 **Projects:** Explore my [Personal Portfolio](https://ferguson-dev.vercel.app)
+*   📧 **Inquiries:** Drop an email at [blueinv73@gmail.com](mailto:blueinv73@gmail.com)
+*   📱 **Content:** Follow my updates on [TikTok](https://www.tiktok.com/@iliminode)
 
 
 ## 💻 Tech Stack
