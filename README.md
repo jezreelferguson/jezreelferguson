@@ -70,6 +70,9 @@ I'm a Full Stack Software Engineer with experience building AI/ML solutions, bac
 
 - 🎬 **CineVerse**  
   An IMDb-inspired mobile application that allows users to discover trending movies, explore detailed information, search titles, and manage favorites. Built with **React Native, Expo, TypeScript, Axios, and the TMDb API**.
+  - **Kestreq**
+  Api testing software for Macos, Linux and Windows
+  
 
 
   ## 💼 Open to Work
