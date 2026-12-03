@@ -71,10 +71,11 @@ I'm a Full Stack Software Engineer with experience building AI/ML solutions, bac
 - 🎬 **CineVerse**  
   An IMDb-inspired mobile application that allows users to discover trending movies, explore detailed information, search titles, and manage favorites. Built with **React Native, Expo, TypeScript, Axios, and the TMDb API**.
   
-  - **Kestreq**
-  Api testing software for Macos, Linux and Windows
-  **Check it out**:![](https://github.com/opensource-ferg/kestreq/releases/tag/v0.1.0)
-  
+  🚀 **Kestreq** — A modern, offline-first REST API testing desktop application built for developers.
+
+Available for **Linux, macOS, and Windows**.
+
+🔗 **[Check out Kestreq v0.1.0](https://github.com/opensource-ferg/kestreq/releases/tag/v0.1.0)**
 
 
   ## 💼 Open to Work
