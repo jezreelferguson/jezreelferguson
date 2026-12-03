@@ -73,7 +73,7 @@ I'm a Full Stack Software Engineer with experience building AI/ML solutions, bac
   
   - **Kestreq**
   Api testing software for Macos, Linux and Windows
-  Check it out:[](https://github.com/opensource-ferg/kestreq/releases/tag/v0.1.0)
+  **Check it out**:![](https://github.com/opensource-ferg/kestreq/releases/tag/v0.1.0)
   
 
 
